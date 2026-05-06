@@ -1,0 +1,103 @@
+{
+    "info": {
+        "author": null,
+        "author_email": null,
+        "bugtrack_url": null,
+        "classifiers": [
+            "License :: OSI Approved :: MIT License",
+            "Operating System :: OS Independent",
+            "Programming Language :: Python :: 3"
+        ],
+        "description": "# 102203821_Topsis\r\nTOPSIS (Technique for Order Preference by Similarity to Ideal Solution) is a decision-making method used for ranking alternatives based on multiple criteria.\r\n\r\n## Installation\r\n\r\nYou can install this package using pip:\r\n\r\n```bash\r\npip install 102203821_Topsis\r\n",
+        "description_content_type": "text/markdown",
+        "docs_url": null,
+        "download_url": null,
+        "downloads": {
+            "last_day": -1,
+            "last_month": -1,
+            "last_week": -1
+        },
+        "dynamic": null,
+        "home_page": "https://github.com/Archit-29/102203821_topsis",
+        "keywords": null,
+        "license": null,
+        "license_expression": null,
+        "license_files": null,
+        "maintainer": null,
+        "maintainer_email": null,
+        "name": "102203821-topsis",
+        "package_url": "https://pypi.org/project/102203821-topsis/",
+        "platform": null,
+        "project_url": "https://pypi.org/project/102203821-topsis/",
+        "project_urls": {
+            "Homepage": "https://github.com/Archit-29/102203821_topsis"
+        },
+        "provides_extra": null,
+        "release_url": "https://pypi.org/project/102203821-topsis/0.1/",
+        "requires_dist": [
+            "numpy",
+            "pandas",
+            "openpyxl"
+        ],
+        "requires_python": ">=3.6",
+        "summary": "TOPSIS implementation for ranking alternatives based on multiple criteria",
+        "version": "0.1",
+        "yanked": false,
+        "yanked_reason": null
+    },
+    "last_serial": 27015799,
+    "ownership": {
+        "organization": null,
+        "roles": [
+            {
+                "role": "Owner",
+                "user": "archit29"
+            }
+        ]
+    },
+    "urls": [
+        {
+            "comment_text": "",
+            "digests": {
+                "blake2b_256": "1e61c9f44ac5d2c974f7251cebfb51c126e5f3ee90202caee2c0f968d3cd588c",
+                "md5": "36820d2922689b2809383cfabaa154de",
+                "sha256": "83cd566955301aa5e2f33752122c48795345f04fde2857d35c3ceb9270165dbb"
+            },
+            "downloads": -1,
+            "filename": "102203821_topsis-0.1-py3-none-any.whl",
+            "has_sig": false,
+            "md5_digest": "36820d2922689b2809383cfabaa154de",
+            "packagetype": "bdist_wheel",
+            "python_version": "py3",
+            "requires_python": ">=3.6",
+            "size": 3559,
+            "upload_time": "2025-01-18T15:56:06",
+            "upload_time_iso_8601": "2025-01-18T15:56:06.902918Z",
+            "url": "https://files.pythonhosted.org/packages/1e/61/c9f44ac5d2c974f7251cebfb51c126e5f3ee90202caee2c0f968d3cd588c/102203821_topsis-0.1-py3-none-any.whl",
+            "yanked": false,
+            "yanked_reason": null
+        },
+        {
+            "comment_text": "",
+            "digests": {
+                "blake2b_256": "816eafcadf2161bd1e8484f65a03a7805aa1775b6785f9f9b9381040365fb4eb",
+                "md5": "16beddebd2fe973bc46cf7592c73c10b",
+                "sha256": "788fc51fe267a3a376a7c81cc1adb001096971433234d2b07a418ebfc5ca2e23"
+            },
+            "downloads": -1,
+            "filename": "102203821_topsis-0.1.tar.gz",
+            "has_sig": false,
+            "md5_digest": "16beddebd2fe973bc46cf7592c73c10b",
+            "packagetype": "sdist",
+            "python_version": "source",
+            "requires_python": ">=3.6",
+            "size": 3130,
+            "upload_time": "2025-01-18T15:56:10",
+            "upload_time_iso_8601": "2025-01-18T15:56:10.509468Z",
+            "url": "https://files.pythonhosted.org/packages/81/6e/afcadf2161bd1e8484f65a03a7805aa1775b6785f9f9b9381040365fb4eb/102203821_topsis-0.1.tar.gz",
+            "yanked": false,
+            "yanked_reason": null
+        }
+    ],
+    "vulnerabilities": []
+}

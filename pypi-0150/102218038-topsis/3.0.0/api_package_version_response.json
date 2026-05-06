@@ -1,0 +1,103 @@
+{
+    "info": {
+        "author": "thebrownkidd",
+        "author_email": null,
+        "bugtrack_url": null,
+        "classifiers": [
+            "Development Status :: 1 - Planning",
+            "Intended Audience :: Developers",
+            "Operating System :: MacOS :: MacOS X",
+            "Operating System :: Microsoft :: Windows",
+            "Operating System :: Unix",
+            "Programming Language :: Python :: 3"
+        ],
+        "description": "",
+        "description_content_type": null,
+        "docs_url": null,
+        "download_url": null,
+        "downloads": {
+            "last_day": -1,
+            "last_month": -1,
+            "last_week": -1
+        },
+        "dynamic": null,
+        "home_page": null,
+        "keywords": "python, topsis, machine learning",
+        "license": null,
+        "license_expression": null,
+        "license_files": null,
+        "maintainer": null,
+        "maintainer_email": null,
+        "name": "102218038-topsis",
+        "package_url": "https://pypi.org/project/102218038-topsis/",
+        "platform": null,
+        "project_url": "https://pypi.org/project/102218038-topsis/",
+        "project_urls": null,
+        "provides_extra": null,
+        "release_url": "https://pypi.org/project/102218038-topsis/3.0.0/",
+        "requires_dist": [
+            "pandas",
+            "numpy"
+        ],
+        "requires_python": null,
+        "summary": "Runs topsis algorythm for pre trained models",
+        "version": "3.0.0",
+        "yanked": false,
+        "yanked_reason": null
+    },
+    "last_serial": 24525299,
+    "ownership": {
+        "organization": null,
+        "roles": [
+            {
+                "role": "Owner",
+                "user": "thebrownkidd"
+            }
+        ]
+    },
+    "urls": [
+        {
+            "comment_text": "",
+            "digests": {
+                "blake2b_256": "5a5ba4f7834d193d207eb5a2f754c857413b993ca136c79c0ea80f27851fe029",
+                "md5": "73ead6c5f9464fb96578db16348f2d99",
+                "sha256": "258ae7b041c8071838e7dece4a3c7f5c2d5081c74e9b2a916a7eb307a891d325"
+            },
+            "downloads": -1,
+            "filename": "102218038_topsis-3.0.0-py3-none-any.whl",
+            "has_sig": false,
+            "md5_digest": "73ead6c5f9464fb96578db16348f2d99",
+            "packagetype": "bdist_wheel",
+            "python_version": "py3",
+            "requires_python": null,
+            "size": 2851,
+            "upload_time": "2024-08-11T19:22:35",
+            "upload_time_iso_8601": "2024-08-11T19:22:35.801630Z",
+            "url": "https://files.pythonhosted.org/packages/5a/5b/a4f7834d193d207eb5a2f754c857413b993ca136c79c0ea80f27851fe029/102218038_topsis-3.0.0-py3-none-any.whl",
+            "yanked": false,
+            "yanked_reason": null
+        },
+        {
+            "comment_text": "",
+            "digests": {
+                "blake2b_256": "dd4728504341a3a364c8d4fa12865dcf959fbaedb3c548b4c3630a042f9d2055",
+                "md5": "ea72c12646f69d0cc04cc966648ed2a4",
+                "sha256": "caf64fbd31e3e0dc0823a6e9c03fa603b870c7f244969ea43afdaa398483a019"
+            },
+            "downloads": -1,
+            "filename": "102218038_topsis-3.0.0.tar.gz",
+            "has_sig": false,
+            "md5_digest": "ea72c12646f69d0cc04cc966648ed2a4",
+            "packagetype": "sdist",
+            "python_version": "source",
+            "requires_python": null,
+            "size": 2590,
+            "upload_time": "2024-08-11T19:22:37",
+            "upload_time_iso_8601": "2024-08-11T19:22:37.701573Z",
+            "url": "https://files.pythonhosted.org/packages/dd/47/28504341a3a364c8d4fa12865dcf959fbaedb3c548b4c3630a042f9d2055/102218038_topsis-3.0.0.tar.gz",
+            "yanked": false,
+            "yanked_reason": null
+        }
+    ],
+    "vulnerabilities": []
+}
