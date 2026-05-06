@@ -1,0 +1,96 @@
+{
+    "info": {
+        "author": null,
+        "author_email": null,
+        "bugtrack_url": null,
+        "classifiers": [],
+        "description": "# 102203525_TOPSIS\r\n\r\n`102203525_TOPSIS` is a Python package that implements the TOPSIS (Technique for Order of Preference by Similarity to Ideal Solution) method, which is a multi-criteria decision analysis method. This package allows users to calculate TOPSIS scores and ranks for given datasets.\r\n\r\n## Installation\r\n\r\nYou can install the package using pip:\r\n\r\n```bash\r\npip install 102203525_TOPSIS\r\n```\r\n\r\n## Command-Line Usage\r\n\r\nAfter installation, you can use the `run-topsis` command to perform the analysis.\r\n\r\n### Command Syntax\r\n\r\n```bash\r\nrun-topsis <input_data_file> <weights> <impacts> <result_file_name>\r\n```\r\n\r\n- `<input_data_file>`: Path to the input data file (CSV or Excel).\r\n- `<weights>`: Comma-separated list of weights for each criterion.\r\n- `<impacts>`: Comma-separated list of impacts for each criterion (`+` for beneficial, `-` for non-beneficial).\r\n- `<result_file_name>`: Path to save the result file (CSV or Excel).\r\n\r\n### Sample Command\r\n\r\n```bash\r\nrun-topsis data/input.xlsx \"0.4,0.3,0.2,0.1\" \"+,+,-,+\" result/output.xlsx\r\n```\r\n\r\n### How It Works\r\n\r\n1. **Data Loading**: The script reads the input data from the specified file.\r\n2. **Normalization**: Each column is normalized to make the data comparable.\r\n3. **Weighting**: The normalized data is weighted according to the provided weights.\r\n4. **Ideal Solutions**: Ideal best and worst solutions are determined based on the impacts (`+` or `-`).\r\n5. **Separation Measures**: The distance of each alternative from the ideal best and worst solutions is calculated.\r\n6. **TOPSIS Score**: The relative closeness to the ideal solution is computed.\r\n7. **Ranking**: Alternatives are ranked based on their TOPSIS scores.\r\n\r\n## Example\r\n\r\n### Input Data (`input.xlsx`):\r\n\r\n| Alternative | Criterion 1 | Criterion 2 | Criterion 3 | Criterion 4 |\r\n|-------------|-------------|-------------|-------------|-------------|\r\n| A           | 250         | 16          | 12          | 5           |\r\n| B           | 200         | 20          | 8           | 3           |\r\n| C           | 300         | 11          | 15          | 7           |\r\n| D           | 275         | 15          | 10          | 4           |\r\n\r\n### Running the Command:\r\n\r\n```bash\r\nrun-topsis input.xlsx \"0.4,0.3,0.2,0.1\" \"+,+,-,+\" output.xlsx\r\n```\r\n\r\n### Result Data (`output.xlsx`):\r\n\r\n| Alternative | Criterion 1 | Criterion 2 | Criterion 3 | Criterion 4 | topsis_scores | rank |\r\n|-------------|-------------|-------------|-------------|-------------|---------------|------|\r\n| A           | 250         | 16          | 12          | 5           | 0.691         | 2    |\r\n| B           | 200         | 20          | 8           | 3           | 0.437         | 4    |\r\n| C           | 300         | 11          | 15          | 7           | 0.824         | 1    |\r\n| D           | 275         | 15          | 10          | 4           | 0.620         | 3    |\r\n\r\n---\r\n\r\nBy following the above steps, you can easily perform TOPSIS analysis using the `102203525_TOPSIS` package. For any issues or suggestions, feel free to open an issue on the [GitHub repository](https://github.com/NotLovishGarg/102203525_topsis).\r\n\r\nThe Link to this Python Package on [PyPi](https://pypi.org/project/102203525-TOPSIS/)\r\n",
+        "description_content_type": "text/markdown",
+        "docs_url": null,
+        "download_url": null,
+        "downloads": {
+            "last_day": -1,
+            "last_month": -1,
+            "last_week": -1
+        },
+        "dynamic": null,
+        "home_page": null,
+        "keywords": null,
+        "license": null,
+        "license_expression": null,
+        "license_files": null,
+        "maintainer": null,
+        "maintainer_email": null,
+        "name": "102203525-TOPSIS",
+        "package_url": "https://pypi.org/project/102203525-TOPSIS/",
+        "platform": null,
+        "project_url": "https://pypi.org/project/102203525-TOPSIS/",
+        "project_urls": null,
+        "provides_extra": null,
+        "release_url": "https://pypi.org/project/102203525-TOPSIS/0.1.3/",
+        "requires_dist": [
+            "numpy",
+            "pandas"
+        ],
+        "requires_python": null,
+        "summary": "A Python package for TOPSIS (Technique for Order of Preference by Similarity to Ideal Solution)",
+        "version": "0.1.3",
+        "yanked": false,
+        "yanked_reason": null
+    },
+    "last_serial": 27023972,
+    "ownership": {
+        "organization": null,
+        "roles": [
+            {
+                "role": "Owner",
+                "user": "lovishhh"
+            }
+        ]
+    },
+    "urls": [
+        {
+            "comment_text": "",
+            "digests": {
+                "blake2b_256": "880b7bb228f8fab648da87722c5e41657ac726b82118ccec5ea1ca7f228ef0d1",
+                "md5": "6f25d6656b8641732977240057cb24ec",
+                "sha256": "318afd2ee759624cb32612295e546d456482cd1c512068d97f14c7517e6a4810"
+            },
+            "downloads": -1,
+            "filename": "102203525_TOPSIS-0.1.3-py3-none-any.whl",
+            "has_sig": false,
+            "md5_digest": "6f25d6656b8641732977240057cb24ec",
+            "packagetype": "bdist_wheel",
+            "python_version": "py3",
+            "requires_python": null,
+            "size": 5891,
+            "upload_time": "2025-01-19T14:16:18",
+            "upload_time_iso_8601": "2025-01-19T14:16:18.959844Z",
+            "url": "https://files.pythonhosted.org/packages/88/0b/7bb228f8fab648da87722c5e41657ac726b82118ccec5ea1ca7f228ef0d1/102203525_TOPSIS-0.1.3-py3-none-any.whl",
+            "yanked": false,
+            "yanked_reason": null
+        },
+        {
+            "comment_text": "",
+            "digests": {
+                "blake2b_256": "bace3601616bd9c5bf89ad89df242c0b007bfca7a79319e077da5b8c19f1e8ab",
+                "md5": "75d2f53304ba067493af702b087431f2",
+                "sha256": "e495566ec914e555dfc80cfe93b48b8c2c8b43f09867f87a1b7d768da69d3c9c"
+            },
+            "downloads": -1,
+            "filename": "102203525_TOPSIS-0.1.3.tar.gz",
+            "has_sig": false,
+            "md5_digest": "75d2f53304ba067493af702b087431f2",
+            "packagetype": "sdist",
+            "python_version": "source",
+            "requires_python": null,
+            "size": 3259,
+            "upload_time": "2025-01-19T14:16:20",
+            "upload_time_iso_8601": "2025-01-19T14:16:20.854016Z",
+            "url": "https://files.pythonhosted.org/packages/ba/ce/3601616bd9c5bf89ad89df242c0b007bfca7a79319e077da5b8c19f1e8ab/102203525_TOPSIS-0.1.3.tar.gz",
+            "yanked": false,
+            "yanked_reason": null
+        }
+    ],
+    "vulnerabilities": []
+}
